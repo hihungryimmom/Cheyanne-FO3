@@ -15,7 +15,7 @@ try {
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
     & $Python compile_cel.py
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-    Copy-Item -LiteralPath "$MinHook/LICENSE.txt" -Destination 'mo2/MinHook-LICENSE.txt'
+    Copy-Item -LiteralPath "$MinHook/LICENSE.txt" -Destination 'mo2/Third-party notices.txt'
 } finally {
     Pop-Location
 }

@@ -1,8 +1,10 @@
 # Cheyanne FO3
 
-Cheyanne race and uniform for Fallout 3. The uniform is split into separate top and bottom items. Cel shading follows the game's lighting.
+Cheyanne race and uniform for Fallout 3, with separate upper and lower uniform pieces and cel shading that follows the game's lighting.
 
-Install the ZIP from [Releases](../../releases) with Mod Organizer 2. Enable both ESPs. Cel shading requires FOSE.
+Install the ZIP from [Releases](../../releases) as a single Mod Organizer 2 mod and enable `Cheyanne.esp`. Cel shading requires FOSE.
+
+The merged ESP has a new filename and new outfit FormIDs. Use a new save or a save from before installing the earlier package.
 
 ## Build the shader plugin
 
