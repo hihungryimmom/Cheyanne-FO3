@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.zip
+*.pdb
+*.fos
+*.fose
+*.log
+shader-cel/build/
+shader-cel/mo2/
+shader-cel/independent/
+shader-cel/independent-source/
+shader-cel/leg-material/
+shader-cel/hips-material/
+reference/
+tools/
+uniform-split/
+m200-leg-balance-fix/
