@@ -4,8 +4,6 @@ Cheyanne race and uniform for Fallout 3, with separate upper and lower uniform p
 
 Install the ZIP from [Releases](../../releases) as a single Mod Organizer 2 mod and enable `Cheyanne.esp`. Cel shading requires FOSE.
 
-The merged ESP has a new filename and new outfit FormIDs. Use a new save or a save from before installing the earlier package.
-
 ## Build the shader plugin
 
 On Windows, use Python 3, Zig, and the MinHook 1.3.4 source tree.
